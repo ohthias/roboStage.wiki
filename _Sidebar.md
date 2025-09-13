@@ -8,7 +8,6 @@
 ## 🛠️ Guias Rápidos
 - [Instalação e Setup](./Instalacao)  
 - [Primeiros Passos](./Primeiros-Passos)  
-- [Gerenciamento de Equipes](./Equipes)  
 
 ## 🧩 Módulos Principais
 - [QuickBrick Studio](./QuickBrick-Studio)  
@@ -23,7 +22,6 @@
 
 ## 🔐 Políticas
 - [Política de Privacidade](./Política-de-Privacidade)  
-- [Termos de Uso](./Termos-de-Uso)  
 
 ## 🔗 Links Externos
 - 🌐 [Site oficial](https://robo-stage.vercel.app/)  
