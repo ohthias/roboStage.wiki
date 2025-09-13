@@ -6,7 +6,6 @@
 - [Roadmap](./Roadmap)  
 
 ## 🛠️ Guias Rápidos
-- [Instalação e Setup](./Instalacao)  
 - [Primeiros Passos](./Primeiros-Passos)  
 
 ## 🧩 Módulos Principais
@@ -17,7 +16,7 @@
 - [Matriz SWOT](./Matriz-SWOT)  
 
 ## 📦 Releases
-- [Release Notes](./Releases)  
+- [Release Notes](https://github.com/ohthias/roboStage/releases/tag/v3.0.0)  
 - [Changelog Completo](https://github.com/ohthias/roboStage/releases)  
 
 ## 🔐 Políticas
